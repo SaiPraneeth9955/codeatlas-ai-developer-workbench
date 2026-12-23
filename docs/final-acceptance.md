@@ -18,6 +18,8 @@
 
 Lexical, semantic and hybrid each retrieved the expected file in the top five for 19/20 questions. MRR@5 was 0.80, 0.79 and 0.82, respectively. Direct generation passed 0/2 tasks. Grounded generation and grounded generation with repair each passed 1/2. Neither top-five recall nor repair success increased in this pilot. Human timing remains unmeasured.
 
+Lighthouse 13.9.1 desktop measured performance 100, accessibility 100, LCP 571 ms and total blocking time 0 ms on one local production-build navigation. A first run flagged 22 px source-line controls. The 24 px correction passed the targeted audit and the browser suite. These measurements cover the default Explore view. [Lighthouse summary](demo/lighthouse-summary.json)
+
 ## Résumé entry
 
 **CodeAtlas · AI Codebase Intelligence and Developer Productivity Workbench**

@@ -15,7 +15,7 @@
 
 - Publication target is `SaiPraneeth9955/codeatlas-ai-developer-workbench`. See the final acceptance report for current artifact status.
 - The implementation supports controlled Python and TypeScript fixtures. It does not import arbitrary local repositories.
-- Browser acceptance covered the functional flows above. Full screen-reader validation, exhaustive responsive permutations, Lighthouse scoring, React profiling and multi-device latency checks remain open.
+- Browser acceptance covered the functional flows above. Full screen-reader validation, exhaustive responsive permutations, React profiling and multi-device latency checks remain open.
 - Claude Desktop application interaction remains pending. The independent stdio client verifies the protocol.
 - The static scanner is deliberately narrow. Docker verification is a constrained local runner, and application security and accessibility checks do not certify broader deployment.
 - Generated tests and documentation currently provide source-grounded drafts. Review and validation are required before use as production test code or documentation.

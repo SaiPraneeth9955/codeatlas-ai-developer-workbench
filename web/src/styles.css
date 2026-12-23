@@ -82,6 +82,7 @@ kbd { border:1px solid var(--strong-border); padding:1px 4px; border-radius:3px;
 .code-line { display:flex; align-items:baseline; min-width:max-content; min-height:23px; }
 .code-line code { white-space:pre; padding-right:16px; }
 .code-line .line-number { min-width:44px; border:0; font:inherit; text-align:right; color:#9aa9bf; padding:0 12px 0 4px; user-select:none; }
+.code-line button.line-number { min-height:24px; min-width:44px; }
 .code-line.selected { background:#26354d; box-shadow:inset 2px 0 var(--blue); }
 .code-line.hunk { color:#acd0ff; background:#263244; }.code-line.added { background:#20382e; }.code-line.removed { background:#3b2830; }
 .syntax-keyword { color:#caaaf6; }.syntax-string { color:#a3d6b5; }.syntax-number { color:#edc58c; }.syntax-call { color:#a9c8ff; }.syntax-comment { color:#a3adc0; }

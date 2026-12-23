@@ -1,0 +1,11 @@
+{
+  "lighthouse": "13.9.1",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "preset": "desktop",
+  "target": "local production build",
+  "performance": 1,
+  "accessibility": 1,
+  "lcp_ms": 571.0,
+  "tbt_ms": 0.0,
+  "target_size": 1
+}

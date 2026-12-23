@@ -1,7 +1,7 @@
 {
-  "dom_ready_ms": 97,
-  "loaded_ms": 98,
-  "response_ms": 59,
+  "dom_ready_ms": 59,
+  "loaded_ms": 60,
+  "response_ms": 15,
   "viewport": [
     1440,
     900

@@ -2,9 +2,10 @@
 
 import argparse
 import json
+import tempfile
 from pathlib import Path
 
-from codeatlas.index import snapshot
+from codeatlas.index import FILE_LIMIT, snapshot
 from codeatlas.state import Store
 from codeatlas.verify import container, write_snapshot
 
@@ -35,7 +36,17 @@ def main():
         return
     if not target.is_dir():
         parser.error("Prepare that task first")
-    result = container(source, target)
+    path = "app/rules.py" if repo == "parcel-ledger" else "src/retry.ts"
+    candidate = target / path
+    workspace_nodes = (target, candidate.parent, candidate)
+    if any(node.is_symlink() or node.is_junction() for node in workspace_nodes):
+        parser.error("Study checkout must contain plain local workspace files")
+    if not candidate.is_file() or candidate.stat().st_size > FILE_LIMIT:
+        parser.error("The expected editable source file is missing or too large")
+    with tempfile.TemporaryDirectory(prefix="study-check-", dir=ROOT) as working:
+        stage = Path(working)
+        write_snapshot(source, stage, {path: candidate.read_text(encoding="utf-8")})
+        result = container(source, stage)
     report = ROOT / (args.task + "-verification.json")
     report.write_text(json.dumps(result, indent=2), encoding="utf-8")
     print(result["log"])
