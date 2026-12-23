@@ -1,0 +1,181 @@
+{
+  "protocol": "fixture-change-pilot-1",
+  "model": "qwen2.5-coder:3b",
+  "trials": [
+    {
+      "protocol": "fixture-change-pilot-1",
+      "task": "relay-retry",
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "condition": "grounded_verified",
+      "status": "passed",
+      "patch": "6326116d74a04401839437cf0d35147e",
+      "attempts": 1,
+      "runs": [
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 5281,
+          "token_usage": {
+            "input_tokens": 1461,
+            "output_tokens": 134,
+            "total_tokens": 1595
+          },
+          "finding_count": 0,
+          "candidate_exit": 0
+        }
+      ],
+      "detail": "Applicable patch \u00b7 baseline failed",
+      "duration_ms": 6865,
+      "id": "b9eb0e3845664263b4aa83c4100d6195",
+      "created": "2026-12-22T03:09:57.885596+00:00"
+    },
+    {
+      "protocol": "fixture-change-pilot-1",
+      "task": "relay-retry",
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "condition": "grounded",
+      "status": "passed",
+      "patch": "083af86671ad487f9e1eab69dd155120",
+      "attempts": 1,
+      "runs": [
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 2264,
+          "token_usage": {
+            "input_tokens": 1461,
+            "output_tokens": 134,
+            "total_tokens": 1595
+          },
+          "finding_count": 0,
+          "candidate_exit": 0
+        }
+      ],
+      "detail": "Applicable patch \u00b7 baseline failed",
+      "duration_ms": 4068,
+      "id": "3a3104c19cd641358fdaa5769387c9b7",
+      "created": "2026-12-22T03:09:51.001025+00:00"
+    },
+    {
+      "protocol": "fixture-change-pilot-1",
+      "task": "relay-retry",
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "condition": "direct",
+      "status": "invalid",
+      "patch": null,
+      "attempts": 1,
+      "runs": [
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 4167,
+          "token_usage": {
+            "input_tokens": 126,
+            "output_tokens": 84,
+            "total_tokens": 210
+          },
+          "error": "ValueError"
+        }
+      ],
+      "detail": "Edits must replace complete source lines",
+      "duration_ms": 4201,
+      "id": "2ce307493bc04a6482ff987eab99c68f",
+      "created": "2026-12-22T03:09:46.915867+00:00"
+    },
+    {
+      "protocol": "fixture-change-pilot-1",
+      "task": "parcel-rating",
+      "repo": "parcel-ledger",
+      "base": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+      "condition": "grounded_verified",
+      "status": "invalid",
+      "patch": null,
+      "attempts": 2,
+      "runs": [
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 5125,
+          "token_usage": {
+            "input_tokens": 1632,
+            "output_tokens": 93,
+            "total_tokens": 1725
+          },
+          "error": "ValueError"
+        },
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 9818,
+          "token_usage": {
+            "input_tokens": 1639,
+            "output_tokens": 93,
+            "total_tokens": 1732
+          },
+          "error": "ValueError"
+        }
+      ],
+      "detail": "Edits must replace complete source lines",
+      "duration_ms": 15040,
+      "id": "a5d1d044f398457896a9f739096640b1",
+      "created": "2026-12-22T03:09:42.680086+00:00"
+    },
+    {
+      "protocol": "fixture-change-pilot-1",
+      "task": "parcel-rating",
+      "repo": "parcel-ledger",
+      "base": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+      "condition": "grounded",
+      "status": "invalid",
+      "patch": null,
+      "attempts": 1,
+      "runs": [
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 5143,
+          "token_usage": {
+            "input_tokens": 1632,
+            "output_tokens": 93,
+            "total_tokens": 1725
+          },
+          "error": "ValueError"
+        }
+      ],
+      "detail": "Edits must replace complete source lines",
+      "duration_ms": 8000,
+      "id": "dee232c57a7b4b45b41b6ab63e8edfea",
+      "created": "2026-12-22T03:09:27.620341+00:00"
+    },
+    {
+      "protocol": "fixture-change-pilot-1",
+      "task": "parcel-rating",
+      "repo": "parcel-ledger",
+      "base": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+      "condition": "direct",
+      "status": "invalid",
+      "patch": null,
+      "attempts": 1,
+      "runs": [
+        {
+          "model": "qwen2.5-coder:3b",
+          "prompt_version": "engineering-change-1",
+          "duration_ms": 7916,
+          "token_usage": {
+            "input_tokens": 125,
+            "output_tokens": 136,
+            "total_tokens": 261
+          },
+          "error": "ValueError"
+        }
+      ],
+      "detail": "Edits must replace complete source lines",
+      "duration_ms": 7952,
+      "id": "cf56a0d156bf4e88a218851d39b8ffc2",
+      "created": "2026-12-22T03:09:19.600226+00:00"
+    }
+  ]
+}

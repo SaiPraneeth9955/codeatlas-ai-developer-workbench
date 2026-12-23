@@ -1,0 +1,122 @@
+[
+  [
+    "parcel-ledger",
+    "Where does the GET quote endpoint translate a pricing exception?",
+    "app/main.py",
+    "get_quote"
+  ],
+  [
+    "parcel-ledger",
+    "Which function rounds the parcel weight to billable kilograms?",
+    "app/rules.py",
+    "quote_parcel"
+  ],
+  [
+    "parcel-ledger",
+    "Which module normalizes casing and whitespace in destination names?",
+    "app/zones.py",
+    "base_rate"
+  ],
+  [
+    "parcel-ledger",
+    "Where is the INSERT that records a new manifest?",
+    "app/manifest.py",
+    "create_manifest"
+  ],
+  [
+    "parcel-ledger",
+    "Where is positive weight enforced in the database schema?",
+    "migrations/001_initial.sql",
+    null
+  ],
+  [
+    "parcel-ledger",
+    "Which test exercises the existing exact kilogram tariff?",
+    "tests/test_rules.py",
+    "test_exact_kilogram"
+  ],
+  [
+    "parcel-ledger",
+    "Which test covers unsupported destinations?",
+    "tests/test_rules.py",
+    "test_rejects_unknown_destination"
+  ],
+  [
+    "parcel-ledger",
+    "Where is the pricing error type defined?",
+    "app/rules.py",
+    "InvalidParcel"
+  ],
+  [
+    "parcel-ledger",
+    "Where are the local, regional, and remote rates declared?",
+    "app/zones.py",
+    null
+  ],
+  [
+    "parcel-ledger",
+    "Where does the route call the pricing policy?",
+    "app/main.py",
+    "get_quote"
+  ],
+  [
+    "relay-console",
+    "Where is the maxAttempts comparison?",
+    "src/retry.ts",
+    "canRetry"
+  ],
+  [
+    "relay-console",
+    "What statuses are allowed for a Delivery?",
+    "src/retry.ts",
+    "Delivery"
+  ],
+  [
+    "relay-console",
+    "Which method drains pending deliveries?",
+    "src/queue.ts",
+    "DeliveryQueue.drain"
+  ],
+  [
+    "relay-console",
+    "Where does enqueue call the retry eligibility policy?",
+    "src/queue.ts",
+    "DeliveryQueue.enqueue"
+  ],
+  [
+    "relay-console",
+    "Where does the retry endpoint reject negative attempts?",
+    "src/routes.ts",
+    "retryDelivery"
+  ],
+  [
+    "relay-console",
+    "Which baseline test queues a failed delivery?",
+    "tests/queue.test.ts",
+    null
+  ],
+  [
+    "relay-console",
+    "Which class owns the pending collection?",
+    "src/queue.ts",
+    "DeliveryQueue"
+  ],
+  [
+    "relay-console",
+    "Which method returns all entries and empties the queue?",
+    "src/queue.ts",
+    "DeliveryQueue.drain"
+  ],
+  [
+    "relay-console",
+    "Where are HTTP 202 and 409 selected?",
+    "src/routes.ts",
+    "retryDelivery"
+  ],
+  [
+    "relay-console",
+    "Where is the three-attempt business rule documented?",
+    "README.md",
+    null
+  ]
+]

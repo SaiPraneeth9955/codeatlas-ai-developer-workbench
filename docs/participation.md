@@ -1,0 +1,14 @@
+# Single participation checkpoint
+
+## Developer Velocity Lab · 20–30 minutes
+
+Use the two frozen tasks in [change_tasks.json](../evaluation/change_tasks.json). Both are localized one-condition boundary fixes with independent checks and one disposable snapshot each. The tasks use different languages. Record prior familiarity and task order because these differences can dominate the timing for a single participant.
+
+1. Open Velocity Lab → Human study. Use a pseudonym. Choose which task to do first before opening the patch history. Use one task manually and the other with an AI assistant. Record the order and tool.
+2. Prepare each task with `uv run --locked python -m evaluation.study prepare parcel-rating` or `uv run --locked python -m evaluation.study prepare relay-retry`. Edit the corresponding copy under `.codeatlas/study`. The [runbook](operations.md) lists the fixed verification scripts and commands. Start timing immediately before opening the task. For the manual condition, disable generative completion and chat. Ordinary editor and test tooling are allowed.
+3. Run `uv run --locked python -m evaluation.study check <task-id>`. Stop after the independent check or after a 10-minute cap. Save the diff, test output and review seconds. Record completion or abandonment. Use the original fixture path to check hashes and preserve the source. Do not include private code, account data, or tokens in evidence.
+4. For the assisted task, use the logged-in GitHub Copilot or Cursor interface. Save the sanitized exact request, suggested change, accepted changes and real test result. For the other installed tool, if available, spend at most three additional minutes asking for a boundary test on the corresponding disposable task. Keep that exercise outside the timed comparison.
+5. Review generated artifact proposals and record a decision for each exact revision. Generated artifact results are in [final_artifacts.json](../evaluation/final_artifacts.json). Review the test against the source behavior, the documentation against its actual signature, and the migration contract against the generated SQL.
+6. Open Claude Desktop and select the CodeAtlas tools if available. Ask: “List the registered repositories. Search Relay Console for canRetry; retrieve its symbol context. Explain the attempt boundary and cite the exact file and lines.” Save the sanitized transcript and tool results. Verify the citation against `fixtures/relay-console/src/retry.ts`. Record a tool-access limitation if Claude cannot connect.
+
+Run `uv run --locked python -m evaluation.study export` to export the Velocity Lab records with the diffs, tool names and test logs. Human elapsed times and percentage change are pending until you provide both genuine records. A comparison requires matching verified outcomes, and one participant provides no population estimate.

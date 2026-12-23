@@ -1,0 +1,10 @@
+{
+  "dom_ready_ms": 97,
+  "loaded_ms": 98,
+  "response_ms": 59,
+  "viewport": [
+    1440,
+    900
+  ],
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+}

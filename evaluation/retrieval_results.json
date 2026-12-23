@@ -1,0 +1,2977 @@
+{
+  "repositories": {
+    "parcel-ledger": {
+      "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+      "index_ms": 7.246,
+      "embed_documents_ms": 5534.702
+    },
+    "relay-console": {
+      "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "index_ms": 21.196,
+      "embed_documents_ms": 142.578
+    }
+  },
+  "methods": {
+    "lexical": {
+      "cases": 20,
+      "file_recall_at_5": 0.95,
+      "file_mrr_at_5": 0.8,
+      "symbol_cases": 16,
+      "symbol_recall_at_5": 0.9375,
+      "citation_validity": [
+        75,
+        75
+      ],
+      "median_query_ms": 0.0265,
+      "queries": [
+        {
+          "repository": "parcel-ledger",
+          "query": "Where does the GET quote endpoint translate a pricing exception?",
+          "expected_file": "app/main.py",
+          "expected_symbol": "get_quote",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.517,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which function rounds the parcel weight to billable kilograms?",
+          "expected_file": "app/rules.py",
+          "expected_symbol": "quote_parcel",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.04,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which module normalizes casing and whitespace in destination names?",
+          "expected_file": "app/zones.py",
+          "expected_symbol": "base_rate",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 0.032,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is the INSERT that records a new manifest?",
+          "expected_file": "app/manifest.py",
+          "expected_symbol": "create_manifest",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.027,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 3
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is positive weight enforced in the database schema?",
+          "expected_file": "migrations/001_initial.sql",
+          "expected_symbol": null,
+          "file_rank": 2,
+          "symbol_rank": null,
+          "latency_ms": 0.027,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            }
+          ],
+          "valid_citations": 4
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which test exercises the existing exact kilogram tariff?",
+          "expected_file": "tests/test_rules.py",
+          "expected_symbol": "test_exact_kilogram",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.029,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which test covers unsupported destinations?",
+          "expected_file": "tests/test_rules.py",
+          "expected_symbol": "test_rejects_unknown_destination",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.025,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is the pricing error type defined?",
+          "expected_file": "app/rules.py",
+          "expected_symbol": "InvalidParcel",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 0.022,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 4,
+              "end": 5,
+              "symbol": "InvalidParcel"
+            }
+          ],
+          "valid_citations": 2
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where are the local, regional, and remote rates declared?",
+          "expected_file": "app/zones.py",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 0.027,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            }
+          ],
+          "valid_citations": 3
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where does the route call the pricing policy?",
+          "expected_file": "app/main.py",
+          "expected_symbol": "get_quote",
+          "file_rank": 0,
+          "symbol_rank": 0,
+          "latency_ms": 0.024,
+          "citations": [],
+          "valid_citations": 0
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where is the maxAttempts comparison?",
+          "expected_file": "src/retry.ts",
+          "expected_symbol": "canRetry",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.182,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "What statuses are allowed for a Delivery?",
+          "expected_file": "src/retry.ts",
+          "expected_symbol": "Delivery",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.026,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which method drains pending deliveries?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.drain",
+          "file_rank": 1,
+          "symbol_rank": 2,
+          "latency_ms": 0.02,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            }
+          ],
+          "valid_citations": 3
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where does enqueue call the retry eligibility policy?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.enqueue",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.03,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 1,
+              "end": 2,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where does the retry endpoint reject negative attempts?",
+          "expected_file": "src/routes.ts",
+          "expected_symbol": "retryDelivery",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 0.025,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which baseline test queues a failed delivery?",
+          "expected_file": "tests/queue.test.ts",
+          "expected_symbol": null,
+          "file_rank": 2,
+          "symbol_rank": null,
+          "latency_ms": 0.027,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which class owns the pending collection?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.02,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            }
+          ],
+          "valid_citations": 3
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which method returns all entries and empties the queue?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.drain",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 0.024,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where are HTTP 202 and 409 selected?",
+          "expected_file": "src/routes.ts",
+          "expected_symbol": "retryDelivery",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 0.022,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            }
+          ],
+          "valid_citations": 1
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where is the three-attempt business rule documented?",
+          "expected_file": "README.md",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 0.024,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 1
+        }
+      ]
+    },
+    "semantic": {
+      "cases": 20,
+      "file_recall_at_5": 0.95,
+      "file_mrr_at_5": 0.7916666666666667,
+      "symbol_cases": 16,
+      "symbol_recall_at_5": 0.9375,
+      "citation_validity": [
+        100,
+        100
+      ],
+      "median_query_ms": 47.759,
+      "queries": [
+        {
+          "repository": "parcel-ledger",
+          "query": "Where does the GET quote endpoint translate a pricing exception?",
+          "expected_file": "app/main.py",
+          "expected_symbol": "get_quote",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 61.401,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 1,
+              "end": 7,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which function rounds the parcel weight to billable kilograms?",
+          "expected_file": "app/rules.py",
+          "expected_symbol": "quote_parcel",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 39.955,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 4,
+              "end": 5,
+              "symbol": "InvalidParcel"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which module normalizes casing and whitespace in destination names?",
+          "expected_file": "app/zones.py",
+          "expected_symbol": "base_rate",
+          "file_rank": 3,
+          "symbol_rank": 3,
+          "latency_ms": 40.87,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is the INSERT that records a new manifest?",
+          "expected_file": "app/manifest.py",
+          "expected_symbol": "create_manifest",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 45.311,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 1,
+              "end": 7,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is positive weight enforced in the database schema?",
+          "expected_file": "migrations/001_initial.sql",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 39.083,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which test exercises the existing exact kilogram tariff?",
+          "expected_file": "tests/test_rules.py",
+          "expected_symbol": "test_exact_kilogram",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 39.664,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which test covers unsupported destinations?",
+          "expected_file": "tests/test_rules.py",
+          "expected_symbol": "test_rejects_unknown_destination",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 74.543,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is the pricing error type defined?",
+          "expected_file": "app/rules.py",
+          "expected_symbol": "InvalidParcel",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 56.354,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 4,
+              "end": 5,
+              "symbol": "InvalidParcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where are the local, regional, and remote rates declared?",
+          "expected_file": "app/zones.py",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 49.434,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where does the route call the pricing policy?",
+          "expected_file": "app/main.py",
+          "expected_symbol": "get_quote",
+          "file_rank": 0,
+          "symbol_rank": 0,
+          "latency_ms": 60.559,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where is the maxAttempts comparison?",
+          "expected_file": "src/retry.ts",
+          "expected_symbol": "canRetry",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 62.328,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 1,
+              "end": 2,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "What statuses are allowed for a Delivery?",
+          "expected_file": "src/retry.ts",
+          "expected_symbol": "Delivery",
+          "file_rank": 1,
+          "symbol_rank": 4,
+          "latency_ms": 39.394,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which method drains pending deliveries?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.drain",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 68.278,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where does enqueue call the retry eligibility policy?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.enqueue",
+          "file_rank": 3,
+          "symbol_rank": 3,
+          "latency_ms": 46.084,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where does the retry endpoint reject negative attempts?",
+          "expected_file": "src/routes.ts",
+          "expected_symbol": "retryDelivery",
+          "file_rank": 3,
+          "symbol_rank": 3,
+          "latency_ms": 62.295,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which baseline test queues a failed delivery?",
+          "expected_file": "tests/queue.test.ts",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 37.63,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which class owns the pending collection?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 70.297,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which method returns all entries and empties the queue?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.drain",
+          "file_rank": 3,
+          "symbol_rank": 4,
+          "latency_ms": 38.27,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where are HTTP 202 and 409 selected?",
+          "expected_file": "src/routes.ts",
+          "expected_symbol": "retryDelivery",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 53.934,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 1,
+              "end": 2,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where is the three-attempt business rule documented?",
+          "expected_file": "README.md",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 38.031,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            }
+          ],
+          "valid_citations": 5
+        }
+      ]
+    },
+    "hybrid": {
+      "cases": 20,
+      "file_recall_at_5": 0.95,
+      "file_mrr_at_5": 0.825,
+      "symbol_cases": 16,
+      "symbol_recall_at_5": 0.9375,
+      "citation_validity": [
+        100,
+        100
+      ],
+      "median_query_ms": 45.1105,
+      "queries": [
+        {
+          "repository": "parcel-ledger",
+          "query": "Where does the GET quote endpoint translate a pricing exception?",
+          "expected_file": "app/main.py",
+          "expected_symbol": "get_quote",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 40.444,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which function rounds the parcel weight to billable kilograms?",
+          "expected_file": "app/rules.py",
+          "expected_symbol": "quote_parcel",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 41.615,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which module normalizes casing and whitespace in destination names?",
+          "expected_file": "app/zones.py",
+          "expected_symbol": "base_rate",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 40.057,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is the INSERT that records a new manifest?",
+          "expected_file": "app/manifest.py",
+          "expected_symbol": "create_manifest",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 38.178,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 1,
+              "end": 7,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is positive weight enforced in the database schema?",
+          "expected_file": "migrations/001_initial.sql",
+          "expected_symbol": null,
+          "file_rank": 2,
+          "symbol_rank": null,
+          "latency_ms": 48.606,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "migrations/001_initial.sql",
+              "start": 1,
+              "end": 5,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/manifest.py",
+              "start": 4,
+              "end": 10,
+              "symbol": "create_manifest"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which test exercises the existing exact kilogram tariff?",
+          "expected_file": "tests/test_rules.py",
+          "expected_symbol": "test_exact_kilogram",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 37.548,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Which test covers unsupported destinations?",
+          "expected_file": "tests/test_rules.py",
+          "expected_symbol": "test_rejects_unknown_destination",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 52.359,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 1,
+              "end": 4,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where is the pricing error type defined?",
+          "expected_file": "app/rules.py",
+          "expected_symbol": "InvalidParcel",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 61.88,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 4,
+              "end": 5,
+              "symbol": "InvalidParcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/main.py",
+              "start": 8,
+              "end": 14,
+              "symbol": "get_quote"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where are the local, regional, and remote rates declared?",
+          "expected_file": "app/zones.py",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 61.744,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 5,
+              "end": 6,
+              "symbol": "test_exact_kilogram"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "parcel-ledger",
+          "query": "Where does the route call the pricing policy?",
+          "expected_file": "app/main.py",
+          "expected_symbol": "get_quote",
+          "file_rank": 0,
+          "symbol_rank": 0,
+          "latency_ms": 62.719,
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 4,
+              "end": 6,
+              "symbol": "base_rate"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/zones.py",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where is the maxAttempts comparison?",
+          "expected_file": "src/retry.ts",
+          "expected_symbol": "canRetry",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 37.698,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "What statuses are allowed for a Delivery?",
+          "expected_file": "src/retry.ts",
+          "expected_symbol": "Delivery",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 55.252,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which method drains pending deliveries?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.drain",
+          "file_rank": 1,
+          "symbol_rank": 2,
+          "latency_ms": 62.058,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where does enqueue call the retry eligibility policy?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.enqueue",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 39.725,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where does the retry endpoint reject negative attempts?",
+          "expected_file": "src/routes.ts",
+          "expected_symbol": "retryDelivery",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 54.036,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which baseline test queues a failed delivery?",
+          "expected_file": "tests/queue.test.ts",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 70.057,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which class owns the pending collection?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 37.093,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 6,
+              "end": 10,
+              "symbol": "DeliveryQueue.enqueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Which method returns all entries and empties the queue?",
+          "expected_file": "src/queue.ts",
+          "expected_symbol": "DeliveryQueue.drain",
+          "file_rank": 2,
+          "symbol_rank": 2,
+          "latency_ms": 63.685,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 12,
+              "end": 14,
+              "symbol": "DeliveryQueue.drain"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 3,
+              "end": 15,
+              "symbol": "DeliveryQueue"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where are HTTP 202 and 409 selected?",
+          "expected_file": "src/routes.ts",
+          "expected_symbol": "retryDelivery",
+          "file_rank": 1,
+          "symbol_rank": 1,
+          "latency_ms": 37.893,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/queue.ts",
+              "start": 1,
+              "end": 2,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            }
+          ],
+          "valid_citations": 5
+        },
+        {
+          "repository": "relay-console",
+          "query": "Where is the three-attempt business rule documented?",
+          "expected_file": "README.md",
+          "expected_symbol": null,
+          "file_rank": 1,
+          "symbol_rank": null,
+          "latency_ms": 38.067,
+          "citations": [
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 6,
+              "end": 8,
+              "symbol": "canRetry"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/routes.ts",
+              "start": 4,
+              "end": 7,
+              "symbol": "retryDelivery"
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "tests/queue.test.ts",
+              "start": 1,
+              "end": 9,
+              "symbol": null
+            },
+            {
+              "repository": "relay-console",
+              "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+              "path": "src/retry.ts",
+              "start": 1,
+              "end": 4,
+              "symbol": "Delivery"
+            }
+          ],
+          "valid_citations": 5
+        }
+      ]
+    }
+  }
+}

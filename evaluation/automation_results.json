@@ -1,0 +1,236 @@
+{
+  "plan": {
+    "repo": "relay-console",
+    "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+    "task": "Prevent failed deliveries from retrying when attempts equal maxAttempts.",
+    "plan": {
+      "objective": "Prevent failed deliveries from retrying when attempts equal maxAttempts.",
+      "steps": [
+        "Identify the condition in the `canRetry` function that allows a failed delivery to retry."
+      ],
+      "checks": [
+        "Review the `canRetry` function in `retry.ts` (E1) to ensure it correctly checks if a delivery can retry based on its status and attempts."
+      ],
+      "risks": [
+        "Ensure that the `canRetry` function is correctly implemented to prevent failed deliveries from retrying when attempts equal maxAttempts."
+      ],
+      "evidence_ids": [
+        "E1"
+      ]
+    },
+    "evidence": [
+      {
+        "repository": "relay-console",
+        "revision": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+        "path": "src/retry.ts",
+        "start": 6,
+        "end": 8,
+        "symbol": "canRetry"
+      }
+    ],
+    "inference": {
+      "model": "qwen2.5-coder:3b",
+      "prompt_version": "engineering-change-1",
+      "duration_ms": 5758,
+      "token_usage": {
+        "input_tokens": 1211,
+        "output_tokens": 141,
+        "total_tokens": 1352
+      }
+    },
+    "id": "ad891a126eb0460c81e37986719609fc",
+    "created": "2026-12-22T03:18:07.238931+00:00"
+  },
+  "regression_tests": {
+    "template_id": "builtin-0",
+    "template_version": 1,
+    "variables": {
+      "symbol": "quote_parcel"
+    },
+    "repo": "parcel-ledger",
+    "base": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+    "output": {
+      "summary": "Design tests for quote_parcel function",
+      "items": [
+        "Test exact kilogram behavior",
+        "Test reject unknown destination behavior"
+      ],
+      "evidence_ids": [
+        "E2",
+        "E4"
+      ]
+    },
+    "evidence": [
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "tests/test_rules.py",
+        "start": 5,
+        "end": 6,
+        "symbol": "test_exact_kilogram"
+      },
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "tests/test_rules.py",
+        "start": 9,
+        "end": 11,
+        "symbol": "test_rejects_unknown_destination"
+      }
+    ],
+    "inference": {
+      "model": "qwen2.5-coder:3b",
+      "prompt_version": "engineering-change-1",
+      "duration_ms": 3341,
+      "token_usage": {
+        "input_tokens": 1426,
+        "output_tokens": 58,
+        "total_tokens": 1484
+      }
+    },
+    "id": "19582717fe12458f9af522259feff5ff",
+    "created": "2026-12-22T03:18:10.837665+00:00"
+  },
+  "documentation": {
+    "template_id": "builtin-1",
+    "template_version": 1,
+    "variables": {
+      "symbol": "quote_parcel"
+    },
+    "repo": "parcel-ledger",
+    "base": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+    "output": {
+      "summary": "Maintainer Documentation for `quote_parcel`",
+      "items": [
+        "Functionality Overview",
+        "Function Definition",
+        "Error Handling",
+        "Testing",
+        "Dependencies",
+        "Code Structure"
+      ],
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "evidence": [
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "app/main.py",
+        "start": 8,
+        "end": 14,
+        "symbol": "get_quote"
+      },
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "app/rules.py",
+        "start": 8,
+        "end": 16,
+        "symbol": "quote_parcel"
+      },
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "app/main.py",
+        "start": 1,
+        "end": 7,
+        "symbol": null
+      },
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "tests/test_rules.py",
+        "start": 1,
+        "end": 4,
+        "symbol": null
+      },
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "README.md",
+        "start": 1,
+        "end": 3,
+        "symbol": null
+      },
+      {
+        "repository": "parcel-ledger",
+        "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+        "path": "tests/test_rules.py",
+        "start": 5,
+        "end": 6,
+        "symbol": "test_exact_kilogram"
+      }
+    ],
+    "inference": {
+      "model": "qwen2.5-coder:3b",
+      "prompt_version": "engineering-change-1",
+      "duration_ms": 1939,
+      "token_usage": {
+        "input_tokens": 1497,
+        "output_tokens": 93,
+        "total_tokens": 1590
+      }
+    },
+    "id": "bf7154e153514dcb8c2c842f294e4da9",
+    "created": "2026-12-22T03:18:12.863477+00:00"
+  },
+  "migration": {
+    "proposal": {
+      "operation": "backfill",
+      "name": "tracking_note",
+      "data_type": "TEXT",
+      "source_column": "destination",
+      "value": "NULL"
+    },
+    "sql": [
+      "ALTER TABLE parcels ADD COLUMN \"tracking_note\" TEXT",
+      "UPDATE parcels SET \"tracking_note\"=? WHERE \"tracking_note\" IS NULL"
+    ],
+    "risk": "data change on disposable snapshot",
+    "inference": {
+      "model": "qwen2.5-coder:3b",
+      "prompt_version": "engineering-change-1",
+      "duration_ms": 8344,
+      "token_usage": {
+        "input_tokens": 108,
+        "output_tokens": 21,
+        "total_tokens": 129
+      }
+    },
+    "verification": {
+      "status": "passed",
+      "before": [
+        {
+          "type": "table",
+          "name": "parcels",
+          "sql": "CREATE TABLE parcels(id INTEGER PRIMARY KEY, destination TEXT NOT NULL, weight_grams INTEGER NOT NULL CHECK(weight_grams > 0))"
+        }
+      ],
+      "after": [
+        {
+          "type": "table",
+          "name": "parcels",
+          "sql": "CREATE TABLE parcels(id INTEGER PRIMARY KEY, destination TEXT NOT NULL, weight_grams INTEGER NOT NULL CHECK(weight_grams > 0), \"tracking_note\" TEXT)"
+        }
+      ],
+      "rows_before": 2,
+      "rows_after": 2,
+      "original_data_preserved": true,
+      "integrity": true,
+      "foreign_keys": true,
+      "backfill_verified": true,
+      "rollback_verified": true,
+      "at": "2026-12-22T03:18:21.257583+00:00"
+    },
+    "decision": null,
+    "id": "2f8d868bed5046afb29265635852c9f7",
+    "created": "2026-12-22T03:18:21.242178+00:00"
+  }
+}

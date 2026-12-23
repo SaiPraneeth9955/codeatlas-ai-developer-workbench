@@ -1,0 +1,119 @@
+{
+  "test_body": {
+    "body": "test(\"retry queues a failed delivery\", () => {\n  const queue = new DeliveryQueue({ maxAttempts: 3 });\n  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), true);\n  assert.equal(queue.drain().length, 1);\n});"
+  },
+  "test_body_inference": {
+    "model": "qwen2.5-coder:3b",
+    "prompt_version": "engineering-change-1",
+    "duration_ms": 4048,
+    "token_usage": {
+      "input_tokens": 269,
+      "output_tokens": 70,
+      "total_tokens": 339
+    }
+  },
+  "unit_test": {
+    "patch": {
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "plan_id": "b22b5ef60d964afcb21b9756d74d1158",
+      "parent": null,
+      "digest": "26820df46320fb2b42a99ebb081711dfb5d9d46f10d72683049a3521955875f5",
+      "summary": "Model-generated addition to tests/queue.test.ts",
+      "files": {
+        "tests/queue.test.ts": "import assert from \"node:assert/strict\";\nimport { test } from \"node:test\";\nimport { DeliveryQueue } from \"../src/queue.ts\";\n\ntest(\"retry queues a failed delivery\", () => {\n  const queue = new DeliveryQueue();\n  assert.equal(queue.enqueue({ attempts: 1, status: \"failed\" }), true);\n  assert.equal(queue.drain().length, 1);\n});\r\n\ntest(\"rejects an exhausted delivery\", () => {\ntest(\"retry queues a failed delivery\", () => {\n  const queue = new DeliveryQueue({ maxAttempts: 3 });\n  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), true);\n  assert.equal(queue.drain().length, 1);\n});\n});\n"
+      },
+      "diff": "--- a/tests/queue.test.ts\n+++ b/tests/queue.test.ts\n@@ -7,3 +7,11 @@\n   assert.equal(queue.enqueue({ attempts: 1, status: \"failed\" }), true);\n   assert.equal(queue.drain().length, 1);\n });\r\n+\n+test(\"rejects an exhausted delivery\", () => {\n+test(\"retry queues a failed delivery\", () => {\n+  const queue = new DeliveryQueue({ maxAttempts: 3 });\n+  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), true);\n+  assert.equal(queue.drain().length, 1);\n+});\n+});\n",
+      "inference": {
+        "model": "qwen2.5-coder:3b",
+        "prompt_version": "engineering-change-1",
+        "duration_ms": 4048,
+        "token_usage": {
+          "input_tokens": 269,
+          "output_tokens": 70,
+          "total_tokens": 339
+        }
+      },
+      "verification": null,
+      "decision": null,
+      "id": "478d4e5324a74f53a1f7c3e446573f58",
+      "created": "2026-12-23T02:23:24.369381+00:00"
+    },
+    "model_output": {
+      "body": "test(\"rejects an exhausted delivery\", () => {\ntest(\"retry queues a failed delivery\", () => {\n  const queue = new DeliveryQueue({ maxAttempts: 3 });\n  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), true);\n  assert.equal(queue.drain().length, 1);\n});\n});"
+    },
+    "checks": {
+      "status": "failed",
+      "baseline": {
+        "exit_code": 0,
+        "log": "\u2714 retry queues a failed delivery (1.179167ms)\n\u25b6 rejects an exhausted delivery\n  \u2714 retry queues a failed delivery (0.183785ms)\n\u2714 rejects an exhausted delivery (0.471962ms)\n\u2139 tests 3\n\u2139 suites 0\n\u2139 pass 3\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 179.805654\n",
+        "timed_out": false,
+        "output_limit": false,
+        "status": "passed",
+        "image": "node:24-alpine",
+        "command": [
+          "node",
+          "--test",
+          "/source/tests/queue.test.ts"
+        ],
+        "network": "none"
+      },
+      "corrected": {
+        "exit_code": 1,
+        "log": "\u2714 retry queues a failed delivery (1.146704ms)\n\u25b6 rejects an exhausted delivery\n  \u2716 retry queues a failed delivery (1.055847ms)\n\u2716 rejects an exhausted delivery (1.43208ms)\n\u2139 tests 3\n\u2139 suites 0\n\u2139 pass 1\n\u2139 fail 2\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 169.304627\n\n\u2716 failing tests:\n\ntest at tests/queue.test.ts:12:1\n\u2716 retry queues a failed delivery (1.055847ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  \n  false !== true\n  \n      at TestContext.<anonymous> (file:///source/tests/queue.test.ts:14:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.start (node:internal/test_runner/test:1292:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)\n      at run (node:internal/test_runner/harness:369:12)\n      at test (node:internal/test_runner/harness:378:12)\n      at TestContext.<anonymous> (file:///source/tests/queue.test.ts:12:1)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: false,\n    expected: true,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n",
+        "timed_out": false,
+        "output_limit": false,
+        "status": "failed",
+        "image": "node:24-alpine",
+        "command": [
+          "node",
+          "--test",
+          "/source/tests/queue.test.ts"
+        ],
+        "network": "none"
+      }
+    }
+  },
+  "documentation": {
+    "patch": {
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "plan_id": "10f1a0c22a6241548e4f1ec797f1a4bb",
+      "parent": null,
+      "digest": "33ecdb2bbe6869d4fcf472263dd8127bc6c6487e001f8084dbeb80a1d1139e3d",
+      "summary": "Model-generated addition to README.md",
+      "files": {
+        "README.md": "# Relay Console\n\nOriginal CodeAtlas TypeScript fixture. The retry route validates an attempt count and delegates to the delivery queue. The business rule is that three delivery attempts exhaust the retry budget.\r\n\ncanRetry(delivery: Delivery, maxAttempts: number = 3): boolean; The failed-status requirement is that the delivery status must be \"failed\" and the attempts count must be less than or equal to maxAttempts.\n"
+      },
+      "diff": "--- a/README.md\n+++ b/README.md\n@@ -1,3 +1,5 @@\n # Relay Console\n \n Original CodeAtlas TypeScript fixture. The retry route validates an attempt count and delegates to the delivery queue. The business rule is that three delivery attempts exhaust the retry budget.\r\n+\n+canRetry(delivery: Delivery, maxAttempts: number = 3): boolean; The failed-status requirement is that the delivery status must be \"failed\" and the attempts count must be less than or equal to maxAttempts.\n",
+      "inference": {
+        "model": "qwen2.5-coder:3b",
+        "prompt_version": "engineering-change-1",
+        "duration_ms": 3956,
+        "token_usage": {
+          "input_tokens": 523,
+          "output_tokens": 52,
+          "total_tokens": 575
+        }
+      },
+      "verification": null,
+      "decision": null,
+      "id": "49e7d78ba227455c9066d170d233b5b9",
+      "created": "2026-12-23T02:23:29.860913+00:00"
+    },
+    "model_output": {
+      "body": "canRetry(delivery: Delivery, maxAttempts: number = 3): boolean; The failed-status requirement is that the delivery status must be \"failed\" and the attempts count must be less than or equal to maxAttempts."
+    },
+    "checks": {
+      "status": "structural checks passed",
+      "facts": {
+        "signature_exists": true,
+        "names_symbol": true,
+        "names_arguments": true,
+        "states_return_type": true,
+        "names_default": true
+      },
+      "semantic_review": "pending"
+    }
+  }
+}

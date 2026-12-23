@@ -1,0 +1,109 @@
+{
+  "unit_test": {
+    "patch": {
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "plan_id": "83ea47aec0904ec8b1e364c1966f313a",
+      "parent": null,
+      "digest": "00f5a1978c1a94d0fa1cbb1d20213e0e238cac09a5d99403f9e370a760eeecbd",
+      "summary": "Model-generated addition to tests/queue.test.ts",
+      "files": {
+        "tests/queue.test.ts": "import assert from \"node:assert/strict\";\nimport { test } from \"node:test\";\nimport { DeliveryQueue } from \"../src/queue.ts\";\n\ntest(\"retry queues a failed delivery\", () => {\n  const queue = new DeliveryQueue();\n  assert.equal(queue.enqueue({ attempts: 1, status: \"failed\" }), true);\n  assert.equal(queue.drain().length, 1);\n});\r\n\nimport { test } from \"node:test\";\nimport { DeliveryQueue } from \"../src/queue.ts\";\n\n// Test enqueue returns false when a failed delivery has already attempted exactly three times\n\ntest(\"enqueue returns false when a failed delivery has already attempted exactly three times\", () => {\n  const queue = new DeliveryQueue();\n  queue.enqueue({ attempts: 0, status: \"failed\" });\n  queue.enqueue({ attempts: 1, status: \"failed\" });\n  queue.enqueue({ attempts: 2, status: \"failed\" });\n  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), false);\n});\n"
+      },
+      "diff": "--- a/tests/queue.test.ts\n+++ b/tests/queue.test.ts\n@@ -7,3 +7,16 @@\n   assert.equal(queue.enqueue({ attempts: 1, status: \"failed\" }), true);\n   assert.equal(queue.drain().length, 1);\n });\r\n+\n+import { test } from \"node:test\";\n+import { DeliveryQueue } from \"../src/queue.ts\";\n+\n+// Test enqueue returns false when a failed delivery has already attempted exactly three times\n+\n+test(\"enqueue returns false when a failed delivery has already attempted exactly three times\", () => {\n+  const queue = new DeliveryQueue();\n+  queue.enqueue({ attempts: 0, status: \"failed\" });\n+  queue.enqueue({ attempts: 1, status: \"failed\" });\n+  queue.enqueue({ attempts: 2, status: \"failed\" });\n+  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), false);\n+});\n",
+      "inference": {
+        "model": "qwen2.5-coder:3b",
+        "prompt_version": "engineering-change-1",
+        "duration_ms": 8895,
+        "token_usage": {
+          "input_tokens": 522,
+          "output_tokens": 158,
+          "total_tokens": 680
+        }
+      },
+      "verification": null,
+      "decision": null,
+      "id": "1970084a591f4675b5ab2d8b2af07f8a",
+      "created": "2026-12-23T02:20:39.329864+00:00"
+    },
+    "model_output": {
+      "body": "import { test } from \"node:test\";\nimport { DeliveryQueue } from \"../src/queue.ts\";\n\n// Test enqueue returns false when a failed delivery has already attempted exactly three times\n\ntest(\"enqueue returns false when a failed delivery has already attempted exactly three times\", () => {\n  const queue = new DeliveryQueue();\n  queue.enqueue({ attempts: 0, status: \"failed\" });\n  queue.enqueue({ attempts: 1, status: \"failed\" });\n  queue.enqueue({ attempts: 2, status: \"failed\" });\n  assert.equal(queue.enqueue({ attempts: 3, status: \"failed\" }), false);\n});\n"
+    },
+    "checks": {
+      "status": "failed",
+      "baseline": {
+        "exit_code": 1,
+        "log": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "timed_out": false,
+        "output_limit": false,
+        "status": "failed",
+        "image": "node:24-alpine",
+        "command": [
+          "node",
+          "--test",
+          "/source/tests/queue.test.ts"
+        ],
+        "network": "none"
+      },
+      "corrected": {
+        "exit_code": 1,
+        "log": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n",
+        "timed_out": false,
+        "output_limit": false,
+        "status": "failed",
+        "image": "node:24-alpine",
+        "command": [
+          "node",
+          "--test",
+          "/source/tests/queue.test.ts"
+        ],
+        "network": "none"
+      }
+    }
+  },
+  "documentation": {
+    "patch": {
+      "repo": "relay-console",
+      "base": "b218270d2775631fafa12f71318e1efab27deb03dcbdddfed270fd8977fdc217",
+      "plan_id": "4a25499959af4b089af046bff0471ad3",
+      "parent": null,
+      "digest": "ac677237a4f0fae75f2eee62264bcacee81731e677e515298df6d8d91517e2b4",
+      "summary": "Model-generated addition to README.md",
+      "files": {
+        "README.md": "# Relay Console\n\nOriginal CodeAtlas TypeScript fixture. The retry route validates an attempt count and delegates to the delivery queue. The business rule is that three delivery attempts exhaust the retry budget.\r\n\n### Actual Current Implementation of `canRetry(delivery, maxAttempts)`\n\n- **Argument Names and Types**:\n  - `delivery`: An object of type `Delivery` which includes `attempts` and `status` properties.\n  - `maxAttempts`: An optional number with a default value of 3.\n\n- **Business Rule**:\n  - The function checks if the `status` of the `delivery` is `\n"
+      },
+      "diff": "--- a/README.md\n+++ b/README.md\n@@ -1,3 +1,12 @@\n # Relay Console\n \n Original CodeAtlas TypeScript fixture. The retry route validates an attempt count and delegates to the delivery queue. The business rule is that three delivery attempts exhaust the retry budget.\r\n+\n+### Actual Current Implementation of `canRetry(delivery, maxAttempts)`\n+\n+- **Argument Names and Types**:\n+  - `delivery`: An object of type `Delivery` which includes `attempts` and `status` properties.\n+  - `maxAttempts`: An optional number with a default value of 3.\n+\n+- **Business Rule**:\n+  - The function checks if the `status` of the `delivery` is `\n",
+      "inference": {
+        "model": "qwen2.5-coder:3b",
+        "prompt_version": "engineering-change-1",
+        "duration_ms": 6651,
+        "token_usage": {
+          "input_tokens": 529,
+          "output_tokens": 101,
+          "total_tokens": 630
+        }
+      },
+      "verification": null,
+      "decision": null,
+      "id": "805eed373bc6473fa942d74e4f320eae",
+      "created": "2026-12-23T02:20:46.530496+00:00"
+    },
+    "model_output": {
+      "body": "### Actual Current Implementation of `canRetry(delivery, maxAttempts)`\n\n- **Argument Names and Types**:\n  - `delivery`: An object of type `Delivery` which includes `attempts` and `status` properties.\n  - `maxAttempts`: An optional number with a default value of 3.\n\n- **Business Rule**:\n  - The function checks if the `status` of the `delivery` is `"
+    },
+    "checks": {
+      "status": "failed",
+      "facts": {
+        "signature_exists": true,
+        "names_symbol": true,
+        "names_arguments": true,
+        "states_return_type": false,
+        "names_default": true
+      },
+      "semantic_review": "pending"
+    }
+  },
+  "migration": {
+    "error": "SQL exceeds the confirmed nullable-column intent"
+  }
+}

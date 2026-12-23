@@ -1,0 +1,87 @@
+{
+  "question": "What does quote_parcel do for unsupported destinations?",
+  "answer_runs": [
+    {
+      "repository": "parcel-ledger",
+      "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+      "model": "qwen2.5-coder:3b",
+      "method": "hybrid",
+      "prompt_version": "source-answer-1",
+      "claims": [
+        {
+          "text": "quote_parcel raises an InvalidParcel exception for unsupported destinations.",
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            }
+          ]
+        }
+      ],
+      "limitation": "",
+      "duration_ms": 4606,
+      "token_usage": {
+        "input_tokens": 1327,
+        "output_tokens": 44,
+        "total_tokens": 1371
+      }
+    },
+    {
+      "repository": "parcel-ledger",
+      "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+      "model": "qwen3:4b",
+      "method": "hybrid",
+      "prompt_version": "source-answer-1",
+      "claims": [
+        {
+          "text": "quote_parcel does X for unsupported destinations",
+          "citations": [
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "app/rules.py",
+              "start": 8,
+              "end": 16,
+              "symbol": "quote_parcel"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "tests/test_rules.py",
+              "start": 9,
+              "end": 11,
+              "symbol": "test_rejects_unknown_destination"
+            },
+            {
+              "repository": "parcel-ledger",
+              "revision": "46edf2ba7f50c228711e5ec6cd08379356079fc0b34f56b00489b257d38ba2f2",
+              "path": "README.md",
+              "start": 1,
+              "end": 3,
+              "symbol": null
+            }
+          ]
+        }
+      ],
+      "limitation": "",
+      "duration_ms": 15105,
+      "token_usage": {
+        "input_tokens": 1329,
+        "output_tokens": 54,
+        "total_tokens": 1383
+      }
+    }
+  ]
+}

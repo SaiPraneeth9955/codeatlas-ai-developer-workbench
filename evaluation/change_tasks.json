@@ -1,0 +1,14 @@
+[
+  {
+    "id": "parcel-rating",
+    "repo": "parcel-ledger",
+    "path": "app/rules.py",
+    "objective": "Fix quote_parcel so that every partial kilogram is billed as a full kilogram, while keeping validation and rates unchanged."
+  },
+  {
+    "id": "relay-retry",
+    "repo": "relay-console",
+    "path": "src/retry.ts",
+    "objective": "Fix canRetry so a failed delivery cannot retry when its attempts already equal maxAttempts. Preserve statuses and the default budget."
+  }
+]
