@@ -44,6 +44,14 @@ The runner uses no network, a read-only root filesystem and fixture inputs, non-
 
 ## Verification commands
 
+On Windows, Docker staging uses UUID-named directories created with ordinary
+`Path.mkdir()` under the configured workspace. These directories inherit the
+workspace ACL. Python 3.12's `TemporaryDirectory` can apply a restricted ACL
+that causes Docker Desktop to reject a bind mount with exit code 125. On Unix,
+staging directories use mode 0700. The shared helper rejects redirected parent
+paths and removes its own staging tree on exit, including when a run fails.
+Container restrictions and existing human-study workspaces are unaffected.
+
 ```powershell
 uv run --locked ruff check codeatlas evaluation tests verification fixtures/parcel-ledger
 uv run --locked pytest

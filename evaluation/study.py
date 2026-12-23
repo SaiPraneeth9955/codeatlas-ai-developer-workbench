@@ -2,14 +2,14 @@
 
 import argparse
 import json
-import tempfile
 from pathlib import Path
 
 from codeatlas.index import FILE_LIMIT, snapshot
+from codeatlas.staging import docker_staging_directory
 from codeatlas.state import Store
 from codeatlas.verify import container, write_snapshot
 
-ROOT = Path(".codeatlas/study").resolve()
+ROOT = Path(".codeatlas/study").absolute()
 TASKS = {"parcel-rating": "parcel-ledger", "relay-retry": "relay-console"}
 
 
@@ -43,8 +43,7 @@ def main():
         parser.error("Study checkout must contain plain local workspace files")
     if not candidate.is_file() or candidate.stat().st_size > FILE_LIMIT:
         parser.error("The expected editable source file is missing or too large")
-    with tempfile.TemporaryDirectory(prefix="study-check-", dir=ROOT) as working:
-        stage = Path(working)
+    with docker_staging_directory(ROOT) as stage:
         write_snapshot(source, stage, {path: candidate.read_text(encoding="utf-8")})
         result = container(source, stage)
     report = ROOT / (args.task + "-verification.json")

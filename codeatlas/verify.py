@@ -11,6 +11,7 @@ from uuid import uuid4
 
 from .changes import allowed, fingerprint, static_findings
 from .index import Snapshot
+from .staging import docker_staging_directory
 from .state import Store, utc_now
 
 IMAGE = {"parcel-ledger": "python:3.12-slim", "relay-console": "node:24-alpine"}
@@ -194,9 +195,7 @@ def inspect_candidate(store: Store, index: Snapshot, identity: str) -> dict:
     findings = static_findings(record["files"])
     lint, lint_status = lint_python(record["files"])
     findings.extend(lint)
-    root = store.path.parent.resolve()
-    with tempfile.TemporaryDirectory(prefix="verify-", dir=root) as staging:
-        work = Path(staging)
+    with docker_staging_directory(store.path.parent) as work:
         reference = work / "baseline"
         candidate = work / "candidate"
         write_snapshot(index, reference, {})

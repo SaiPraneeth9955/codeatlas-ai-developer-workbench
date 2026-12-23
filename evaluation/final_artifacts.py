@@ -2,13 +2,13 @@
 
 import argparse
 import json
-import tempfile
 from pathlib import Path
 
 from pydantic import Field
 
 from codeatlas.changes import Edit, PatchOutput, Strict, infer, record_candidate
 from codeatlas.index import snapshot
+from codeatlas.staging import docker_staging_directory
 from codeatlas.state import Store
 from codeatlas.verify import container, write_snapshot
 from codeatlas.workflows import Migration, migration_check, model_migration
@@ -72,9 +72,9 @@ def test_candidate(source, patch):
         "delivery.attempts <= maxAttempts", "delivery.attempts < maxAttempts"
     )
     assert original != reference
-    with tempfile.TemporaryDirectory(dir=store.path.parent.resolve()) as parent:
-        baseline = Path(parent) / "baseline"
-        corrected = Path(parent) / "corrected"
+    with docker_staging_directory(store.path.parent) as parent:
+        baseline = parent / "baseline"
+        corrected = parent / "corrected"
         write_snapshot(relay, baseline, patch["files"])
         write_snapshot(relay, corrected, {**patch["files"], path: reference})
         before = container(relay, baseline, fixture_tests=True)

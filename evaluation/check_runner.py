@@ -1,10 +1,10 @@
 """Check real runner isolation and baseline comparison with known edits."""
 
-import tempfile
 from pathlib import Path
 
 from codeatlas.changes import Edit, PatchOutput, record_candidate
 from codeatlas.index import snapshot
+from codeatlas.staging import docker_staging_directory
 from codeatlas.state import Store
 from codeatlas.verify import inspect_candidate
 
@@ -24,8 +24,8 @@ CASES = [
 ]
 
 Path(".codeatlas").mkdir(exist_ok=True)
-with tempfile.TemporaryDirectory(prefix="runner-check-", dir=Path(".codeatlas").resolve()) as root:
-    store = Store(Path(root) / "test.sqlite3")
+with docker_staging_directory(Path(".codeatlas")) as root:
+    store = Store(root / "test.sqlite3")
     for repo, path, old, new in CASES:
         index = snapshot(repo)
         proposal = PatchOutput(
